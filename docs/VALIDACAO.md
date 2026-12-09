@@ -139,3 +139,21 @@ Executed against `/Applications/Blackmagic RAW/Blackmagic RAW Speed Test.app/Con
 - `./scripts/ql-test.sh --timeout 5` + `open -g "BRAW Preview.app"`: verified `com.lulamov.BRAWPreview.BRAWD` LaunchAgent, `com.lulamov.BRAWPreview.PreviewExtension` / `ThumbnailExtension` registration, `~/Library/Caches/com.lulamov.BRAWPreview/proxies/` population, and `BRAW Preview.app` menu bar launch.
 - Added transparent macOS squircle `app/AppIcon.icns` (`16×16` through `512×512@2x`), wired via `CFBundleIconFile = AppIcon` in `app/Info.plist` and `PBXResourcesBuildPhase` in `MacBRAWPreview.xcodeproj/project.pbxproj`; verified in both `Debug` and `Release` `BRAW Preview.app` bundles with `codesign --verify --deep --strict`.
 - `./scripts/package-beta-dmg.sh` → generated `dist/BRAW-Preview-0.1.0-beta.dmg` (`3.8M`, volume `BRAW Preview Beta`, universal `x86_64 arm64`, `codesign --verify --deep --strict` OK), containing `BRAW Preview.app`, `/Applications` symlink, and `README - Install & Setup (EN-PT).txt` (`docs/BETA-README.txt`). `hdiutil verify` → `VALID`; SHA-256: `66643174120084f2fb1386c417a89b96c0061958ccb5012f7fd6ef209e859220`.
+
+### 6. Hermetic `BRAWDServiceCore` Prewarm Key Isolation Fix (2026-12-08)
+
+- **Root Cause Diagnosed (`TwoStageProxy.serviceCoreTwoStageAndPrewarm` & `TCCFileHandle.xpcFileHandleAllowsProtectedFolderAccess`):**
+  - When `BRAWDServiceCore` was initialized without `settingsDefaults` or `proxyMaxWidthProvider`, `init` ignored `prewarmMaxWidth` (`1280`) and read the host machine's live `UserDefaults(suiteName: "com.lulamov.BRAWPreview")` (`ProxyMaxWidth = 960`).
+  - Measured values during `swift test --filter serviceCoreTwoStageAndPrewarm`:
+    - Prewarm (`schedulePrewarmIfEligible` / `runBackgroundPrewarm`): `effectiveMaxWidth=960`, `includeAudio=false`, `mode=full`, `key=cd6b43a48a2555525a39c6872bc3f629a4bae1d83ae5882b58efb7832a569059`, committed file `.../cache/proxies/cd6b43a48a2555525a39c6872bc3f629a4bae1d83ae5882b58efb7832a569059.mp4`.
+    - Lookup (`proxyStatus(path:maxWidth: 1280)`): `effectiveMaxWidth=1280`, `includeAudio=false`, `mode=full`, `key=2c822ff7cef8a1563ffd8f343af09d02af1d49ed2fdf6153fb49cf8ab2abcd20` (`state=idle`, `fullProxyPath=nil`).
+- **TDD Cycle (RED → GREEN):**
+  - **RED (`isolatedPrewarmKeyMatchesConfiguredPrewarmMaxWidth` in `tests/TwoStageProxyTests.swift`):** `DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer swift test --filter TwoStageProxy` failed with `decoder.recordedMaxWidths == [960]` instead of `[1920]` and mismatched cache keys (`7129fe7f...mp4` vs `e468ad07...mp4`).
+  - **GREEN (`shared/BRAWDServiceCore.swift`):** When `settingsDefaults == nil`, `proxyMaxWidthProvider` falls back to `CacheSettings.normalizedProxyMaxWidth(prewarmMaxWidth)`, `includeAudioProvider` falls back to `CacheSettings.defaultIncludeAudio`, and `resolveActiveCacheStore` uses in-memory defaults without touching host `UserDefaults`. Production `BRAWDServiceDelegate` continues injecting `UserDefaults(suiteName: CacheSettings.suiteName) ?? .standard` via `settingsDefaults`.
+- **Full Suite Verification:**
+  ```bash
+  DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer swift test
+  DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild test -project MacBRAWPreview.xcodeproj -scheme MacBRAWPreview -destination 'platform=macOS'
+  ```
+  - `swift test`: **`✔ Test run with 71 tests in 15 suites passed after 5.384 seconds.`**
+  - `xcodebuild test`: **`✔ Test run with 71 tests in 15 suites passed after 5.470 seconds.`** → **`** TEST SUCCEEDED **`**.

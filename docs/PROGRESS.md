@@ -58,6 +58,7 @@
   - `./scripts/test.sh` → **70/70** tests in **15 suites** in both `swift test` and `xcodebuild test` (`** TEST SUCCEEDED **`), plus **9/9** `argparse` ASan+UBSan and **41/41** C API assertions (including post-review RED → GREEN fixes for Stage 2 pause/cancel status priority, terminal `.stillReady`/`.fullReady` load failure handling, and offline custom cache retention updates).
   - Live Quick Look (`qlmanage -t -x` + `qlmanage -p`) verified all 4 modes, Option A Pause (cached hit + 0-file cold miss), custom cache folder playback via `FileHandleAssetResourceLoader`, and `LSUIElement` menu bar launch.
   - **Branding, Icon & Beta 0.1.0 DMG:** Renamed product to **`BRAW Preview`** (`com.lulamov.BRAWPreview`, default cache `~/Library/Caches/com.lulamov.BRAWPreview/`), added 2D `app/AppIcon.icns`, created bilingual `docs/BETA-README.txt` (EN/PT) and `scripts/package-beta-dmg.sh`, and built + verified `dist/BRAW-Preview-0.1.0-beta.dmg` (`3.8M`, `hdiutil verify` `VALID`).
+  - **Hermetic `BRAWDServiceCore` Defaults Fix (2026-12-08):** Fixed `BRAWDServiceCore` leaking host `UserDefaults` (`com.lulamov.BRAWPreview` / `.standard`) when initialized without `settingsDefaults` (which ignored `prewarmMaxWidth` and caused prewarm vs. `proxyStatus` cache-key mismatches whenever host `ProxyMaxWidth != 1280`). Added regression test `isolatedPrewarmKeyMatchesConfiguredPrewarmMaxWidth` in `tests/TwoStageProxyTests.swift` (**71/71** tests in **15 suites** passing in both `swift test` and `xcodebuild test`).
 
 ### Open Items / Future Optional Work
 

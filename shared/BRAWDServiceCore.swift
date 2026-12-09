@@ -114,10 +114,8 @@ public final class BRAWDServiceCore: NSObject, BRAWDProtocol, @unchecked Sendabl
                 CacheSettings.loadProxyMaxWidth(from: defaultsBox.defaults)
             }
         } else {
-            self.proxyMaxWidthProvider = {
-                let defaults = UserDefaults(suiteName: CacheSettings.suiteName) ?? .standard
-                return CacheSettings.loadProxyMaxWidth(from: defaults)
-            }
+            let fallbackMaxWidth = CacheSettings.normalizedProxyMaxWidth(prewarmMaxWidth)
+            self.proxyMaxWidthProvider = { fallbackMaxWidth }
         }
 
         if let includeAudioProvider {
@@ -127,9 +125,7 @@ public final class BRAWDServiceCore: NSObject, BRAWDProtocol, @unchecked Sendabl
                 CacheSettings.loadIncludeAudio(from: defaultsBox.defaults)
             }
         } else {
-            self.includeAudioProvider = {
-                CacheSettings.loadIncludeAudio(from: .standard)
-            }
+            self.includeAudioProvider = { CacheSettings.defaultIncludeAudio }
         }
 
         if let previewModeProvider {
@@ -590,10 +586,9 @@ public final class BRAWDServiceCore: NSObject, BRAWDProtocol, @unchecked Sendabl
         }
 
         cacheLock.lock()
-        let defaults = settingsDefaults ?? (UserDefaults(suiteName: CacheSettings.suiteName) ?? .standard)
-        let limitBytes = CacheSettings.loadLimitBytes(from: defaults)
-        let autoCleanDays = CacheSettings.loadAutoCleanDays(from: defaults)
-        let configuredCustomURL = CacheSettings.loadCustomCacheDirectoryURL(from: defaults)
+        let limitBytes = settingsDefaults.map { CacheSettings.loadLimitBytes(from: $0) } ?? CacheSettings.defaultCacheLimitBytes
+        let autoCleanDays = settingsDefaults.map { CacheSettings.loadAutoCleanDays(from: $0) } ?? inMemoryAutoCleanDays
+        let configuredCustomURL = settingsDefaults.flatMap { CacheSettings.loadCustomCacheDirectoryURL(from: $0) }
 
         let defaultRoot = (defaultCacheRootOverride ?? FileManager.default.homeDirectoryForCurrentUser
             .appendingPathComponent(CacheStore.defaultDirectoryRelativePath, isDirectory: true))

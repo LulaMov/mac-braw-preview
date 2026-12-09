@@ -203,6 +203,117 @@ struct TwoStageProxyTests {
         #expect(decoder.proxyCalls == 1)
     }
 
+    @Test("Isolated BRAWDServiceCore prewarms using prewarmMaxWidth without leaking host UserDefaults and matches proxyStatus key")
+    func isolatedPrewarmKeyMatchesConfiguredPrewarmMaxWidth() async throws {
+        final class RecordingPrewarmDecoder: BRAWDecoding, @unchecked Sendable {
+            let backendName = "real"
+            let isRealDecoder = true
+            private let lock = NSLock()
+            private var _recordedMaxWidths: [Int] = []
+
+            var recordedMaxWidths: [Int] {
+                lock.lock()
+                defer { lock.unlock() }
+                return _recordedMaxWidths
+            }
+
+            func probe(fileURL: URL) throws -> ClipMetadata {
+                ClipMetadata(width: 320, height: 180, frameRate: 24, frameCount: 12, scaleDivisor: 1, audioChannels: 2, decoderSource: "real")
+            }
+
+            func decodeRGBAFrame(fileURL: URL, frameIndex: Int64, scale: Int) throws -> DecodedFrame {
+                DecodedFrame(width: 320, height: 180, rgbaBytes: Data(repeating: 0x44, count: 320 * 180 * 4), frameIndex: frameIndex)
+            }
+
+            func encodeTwoStageProxyMP4(
+                source: BRAWInputSource,
+                maxWidth: Int,
+                includeAudio: Bool,
+                maxFrames: Int64?,
+                fullOutputURL: URL,
+                quickOutputURL: URL?,
+                onQuickReady: @escaping @Sendable () throws -> Void,
+                onProgress: @escaping @Sendable (Int64, Int64) -> Void,
+                isCancelled: @escaping @Sendable () -> Bool
+            ) throws {
+                lock.lock()
+                _recordedMaxWidths.append(maxWidth)
+                lock.unlock()
+                try H264ProxyEncoder.encodeTwoStageMP4FromRawBuffers(
+                    fullOutputURL: fullOutputURL,
+                    quickOutputURL: nil,
+                    quickFrameCount: nil,
+                    width: 320,
+                    height: 180,
+                    frameRate: 24,
+                    frameCount: 12,
+                    onQuickReady: onQuickReady,
+                    onProgress: onProgress,
+                    isCancelled: isCancelled
+                ) { _, consume in
+                    let frame = Data(repeating: 0x44, count: 320 * 180 * 4)
+                    try frame.withUnsafeBytes { try consume($0) }
+                }
+            }
+        }
+
+        let dir = try makeTempDir()
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        let clip = dir.appendingPathComponent("isolated-prewarm.braw")
+        try Data(repeating: 0xAB, count: 4096).write(to: clip)
+
+        let cache = CacheStore(rootDirectory: dir.appendingPathComponent("cache", isDirectory: true))
+        let decoder = RecordingPrewarmDecoder()
+        let service = BRAWDServiceCore(
+            decoderBridge: DecoderBridge(realBackend: decoder),
+            cacheStore: cache,
+            prewarmMaxWidth: 1920,
+            prewarmEnabledProvider: { true }
+        )
+
+        let expectedKey = try CacheStore.makeKey(
+            forFileAt: clip,
+            maxWidth: 1920,
+            includeAudio: CacheSettings.defaultIncludeAudio,
+            mode: .fullVideoPreview
+        )
+        let expectedProxyURL = try cache.proxyURL(forKey: expectedKey)
+
+        let (thumbData, thumbErr): (Data?, NSError?) = await withCheckedContinuation { cont in
+            service.thumbnail(path: clip.path, maxPixelSize: 256) { d, e in cont.resume(returning: (d, e)) }
+        }
+        #expect(thumbErr == nil)
+        #expect(thumbData != nil)
+
+        var explicitWidthStatus: ProxyStatus?
+        for _ in 0..<60 {
+            let (statusData, err): (Data?, NSError?) = await withCheckedContinuation { cont in
+                service.proxyStatus(path: clip.path, maxWidth: 1920) { d, e in cont.resume(returning: (d, e)) }
+            }
+            #expect(err == nil)
+            if let statusData, let status = try? JSONDecoder().decode(ProxyStatus.self, from: statusData) {
+                explicitWidthStatus = status
+                if status.state == .fullReady { break }
+            }
+            try await Task.sleep(for: .milliseconds(25))
+        }
+
+        #expect(decoder.recordedMaxWidths == [1920])
+        #expect(explicitWidthStatus?.state == .fullReady)
+        #expect(explicitWidthStatus?.fullProxyPath == expectedProxyURL.path)
+
+        let (configuredData, configuredErr): (Data?, NSError?) = await withCheckedContinuation { cont in
+            service.proxyStatus(path: clip.path, maxWidth: BRAWDConstants.useConfiguredProxyMaxWidth) { d, e in
+                cont.resume(returning: (d, e))
+            }
+        }
+        #expect(configuredErr == nil)
+        let configuredStatus = try JSONDecoder().decode(ProxyStatus.self, from: try #require(configuredData))
+        #expect(configuredStatus.state == .fullReady)
+        #expect(configuredStatus.fullProxyPath == expectedProxyURL.path)
+    }
+
     @Test("cancelProxy aborts in-flight encoding cleanly and leaves no .tmp files in cache")
     func cancelProxyCleansUpTempFiles() async throws {
         final class CancellableStubDecoder: BRAWDecoding, @unchecked Sendable {
