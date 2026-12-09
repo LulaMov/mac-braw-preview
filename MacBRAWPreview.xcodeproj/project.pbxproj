@@ -1,0 +1,1051 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A50200000000000000000001 /* AudioDownmixer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000001 /* AudioDownmixer.swift */; };
+		A50200000000000000000006 /* BRAWDServiceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000002 /* BRAWDServiceManager.swift */; };
+		4BB6A7C56EBB2DC218DB1CD9 /* BRAWDClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B212EBA7CDED849FEB28B3A0 /* BRAWDClient.swift */; };
+		9276FF285B60DEFA71E0CDC5 /* BRAWDProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D6818A102D53BDFE57F73A /* BRAWDProtocol.swift */; };
+		912EB9316E933F890F074273 /* BRAWDServiceCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62D32913D8EA9BAA5E6E31F /* BRAWDServiceCore.swift */; };
+		38B4224DCB1B27392748AA45 /* CacheSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1750C8210AE6087145BDEDD0 /* CacheSettings.swift */; };
+		43C188C633745700A7B2659B /* CacheStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0A8B2F294123ADBBEA06939 /* CacheStore.swift */; };
+		7FC3AB89D5AF2D086024464A /* DecoderBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 586EF174BB6191AF266FC189 /* DecoderBridge.swift */; };
+		72C33CE2F1D078EBC5C1762E /* ExtensionDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1018EAB863A513120B03CB7B /* ExtensionDiscovery.swift */; };
+		FA4F76B9C8B63CEE4839A40F /* H264ProxyEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A68A381DC458EF024B05F5 /* H264ProxyEncoder.swift */; };
+		605B69D0B31C6A6CC30B0213 /* MetadataParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D726C7463B1A2AE0812C7FC /* MetadataParser.swift */; };
+		6AF667E98B7302C8292E2741 /* PrewarmScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4BF8DBA5CF7EE63185AA569 /* PrewarmScheduler.swift */; };
+		605CEDA6F2FE7D65032691D9 /* PreviewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA84A8881AB296AC733C0D8 /* PreviewLayout.swift */; };
+		F1A848FB50CFE8519EB31C57 /* ProxyStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C385D32B1F3931C62F8DBAB /* ProxyStatus.swift */; };
+		8C2E6D46BD16709C79A30778 /* MacBRAWPreviewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A32C3A447E31CC5F53F5FCA /* MacBRAWPreviewApp.swift */; };
+		A6020000000000000000000D /* MenuBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000005 /* MenuBarController.swift */; };
+		A6020000000000000000000E /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000006 /* PreferencesView.swift */; };
+		A6020000000000000000000F /* PreferencesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000007 /* PreferencesViewModel.swift */; };
+		A60200000000000000000010 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000008 /* AppIcon.icns */; };
+		A50200000000000000000002 /* AudioDownmixer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000001 /* AudioDownmixer.swift */; };
+		A50200000000000000000007 /* BRAWDServiceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000002 /* BRAWDServiceManager.swift */; };
+		AC484E20427FB80D9B6057AB /* BRAWDClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B212EBA7CDED849FEB28B3A0 /* BRAWDClient.swift */; };
+		D8AAD4BA18F6480706BA2F8A /* BRAWDProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D6818A102D53BDFE57F73A /* BRAWDProtocol.swift */; };
+		090D2C32BD1E66CC756C4163 /* BRAWDServiceCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62D32913D8EA9BAA5E6E31F /* BRAWDServiceCore.swift */; };
+		E8020A32BE42BAA77859C282 /* CacheSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1750C8210AE6087145BDEDD0 /* CacheSettings.swift */; };
+		07E362C13084EDAB5AD04B1D /* CacheStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0A8B2F294123ADBBEA06939 /* CacheStore.swift */; };
+		0F7412E8BE1A73328DB53236 /* DecoderBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 586EF174BB6191AF266FC189 /* DecoderBridge.swift */; };
+		FB4B65D926D0CB13464E1146 /* ExtensionDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1018EAB863A513120B03CB7B /* ExtensionDiscovery.swift */; };
+		C66CED87ADDB9A66A45B2631 /* H264ProxyEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A68A381DC458EF024B05F5 /* H264ProxyEncoder.swift */; };
+		372B217457B8065E6AF57499 /* MetadataParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D726C7463B1A2AE0812C7FC /* MetadataParser.swift */; };
+		F79370ACB7BE50A8F353200E /* PrewarmScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4BF8DBA5CF7EE63185AA569 /* PrewarmScheduler.swift */; };
+		32BFF40D016F7F1C703F5163 /* PreviewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA84A8881AB296AC733C0D8 /* PreviewLayout.swift */; };
+		97987709B32E2FCFE770AE8E /* ProxyStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C385D32B1F3931C62F8DBAB /* ProxyStatus.swift */; };
+		7A6B0A6AD8356ABD50AFB83C /* PreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D40D64F0898FF8FECF37D02 /* PreviewViewController.swift */; };
+		A50200000000000000000003 /* AudioDownmixer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000001 /* AudioDownmixer.swift */; };
+		A50200000000000000000008 /* BRAWDServiceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000002 /* BRAWDServiceManager.swift */; };
+		E5930C590AE23963DF23BF33 /* BRAWDClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B212EBA7CDED849FEB28B3A0 /* BRAWDClient.swift */; };
+		D56EB5FA00922BFD9529F7ED /* BRAWDProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D6818A102D53BDFE57F73A /* BRAWDProtocol.swift */; };
+		0A8A37CD7E5D712C628A2910 /* BRAWDServiceCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62D32913D8EA9BAA5E6E31F /* BRAWDServiceCore.swift */; };
+		1F02FB4026F0916B170B883F /* CacheSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1750C8210AE6087145BDEDD0 /* CacheSettings.swift */; };
+		9F8B98FDC3ECDB1F6FAA9B2E /* CacheStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0A8B2F294123ADBBEA06939 /* CacheStore.swift */; };
+		0F43C78FF25CADB8D6D04FA5 /* DecoderBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 586EF174BB6191AF266FC189 /* DecoderBridge.swift */; };
+		D59EF447418400789A34663E /* ExtensionDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1018EAB863A513120B03CB7B /* ExtensionDiscovery.swift */; };
+		D7E83E2C0536EBB060CC83D1 /* H264ProxyEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A68A381DC458EF024B05F5 /* H264ProxyEncoder.swift */; };
+		22169E44436032206322C4B3 /* MetadataParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D726C7463B1A2AE0812C7FC /* MetadataParser.swift */; };
+		92F9D616B0181CE5957CF60D /* PrewarmScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4BF8DBA5CF7EE63185AA569 /* PrewarmScheduler.swift */; };
+		8627DB894F52DAF88A1C6704 /* PreviewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA84A8881AB296AC733C0D8 /* PreviewLayout.swift */; };
+		D0B17DEC0E7BAB1A73E17DF9 /* ProxyStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C385D32B1F3931C62F8DBAB /* ProxyStatus.swift */; };
+		0AA1BE5980B46593B17987B4 /* ThumbnailProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 191F1DA32FBFC8A8922F3B04 /* ThumbnailProvider.swift */; };
+		A50200000000000000000004 /* AudioDownmixer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000001 /* AudioDownmixer.swift */; };
+		A50200000000000000000009 /* BRAWDServiceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000002 /* BRAWDServiceManager.swift */; };
+		FE603868AB989AE364EA3CA2 /* BRAWDClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B212EBA7CDED849FEB28B3A0 /* BRAWDClient.swift */; };
+		8A952B12BBE59AAEC4716727 /* BRAWDProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D6818A102D53BDFE57F73A /* BRAWDProtocol.swift */; };
+		D89FA81CA24B64A4347CBEC2 /* BRAWDServiceCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62D32913D8EA9BAA5E6E31F /* BRAWDServiceCore.swift */; };
+		A93972900C7AD094C5A677BA /* CacheSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1750C8210AE6087145BDEDD0 /* CacheSettings.swift */; };
+		49D8CB6EDB1C6B11E9A56195 /* CacheStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0A8B2F294123ADBBEA06939 /* CacheStore.swift */; };
+		35B40D6BEF611292F18C8324 /* DecoderBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 586EF174BB6191AF266FC189 /* DecoderBridge.swift */; };
+		B604555C2A46EBA59D1F5930 /* ExtensionDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1018EAB863A513120B03CB7B /* ExtensionDiscovery.swift */; };
+		F4B2E8058B56CD4C9FAB0989 /* H264ProxyEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A68A381DC458EF024B05F5 /* H264ProxyEncoder.swift */; };
+		F356873A8D1B9AD9A3CB68A7 /* MetadataParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D726C7463B1A2AE0812C7FC /* MetadataParser.swift */; };
+		B0CA967ECD91CBFCCBDB51A1 /* PrewarmScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4BF8DBA5CF7EE63185AA569 /* PrewarmScheduler.swift */; };
+		2810A4EC98C8EAE3777A653C /* PreviewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA84A8881AB296AC733C0D8 /* PreviewLayout.swift */; };
+		CBF331B6DD692E78FA3C3BBD /* ProxyStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C385D32B1F3931C62F8DBAB /* ProxyStatus.swift */; };
+		45E0BA52EA5E6347A5DE597D /* BRAWDServiceDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58EBB73D1F315F4AB366C46C /* BRAWDServiceDelegate.swift */; };
+		38827478DD09954254C24516 /* RealBRAWDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79258A3A2E603AC6733BBFA2 /* RealBRAWDecoder.swift */; };
+		312869F4FEE6D47BEA730B59 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA206C5E9B23B5ADE755289 /* main.swift */; };
+		A50200000000000000000005 /* AudioDownmixer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000001 /* AudioDownmixer.swift */; };
+		A5020000000000000000000A /* BRAWDServiceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000002 /* BRAWDServiceManager.swift */; };
+		DA43BD9D7C1F43DFDF9028EE /* BRAWDClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B212EBA7CDED849FEB28B3A0 /* BRAWDClient.swift */; };
+		A4ECECC1A720CBC99191E5BB /* BRAWDProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D6818A102D53BDFE57F73A /* BRAWDProtocol.swift */; };
+		CF8A6E0D7E84CC86A69D269F /* BRAWDServiceCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62D32913D8EA9BAA5E6E31F /* BRAWDServiceCore.swift */; };
+		289E4D56DFC22EF1CAF97C93 /* CacheSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1750C8210AE6087145BDEDD0 /* CacheSettings.swift */; };
+		0B05C516D2AAED8899E373A9 /* CacheStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0A8B2F294123ADBBEA06939 /* CacheStore.swift */; };
+		E34277010564F77DEA051A8C /* DecoderBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 586EF174BB6191AF266FC189 /* DecoderBridge.swift */; };
+		7DE91B7DA20AE3C05E145F68 /* ExtensionDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1018EAB863A513120B03CB7B /* ExtensionDiscovery.swift */; };
+		DB5AD7277FEBFD14915E4674 /* H264ProxyEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A68A381DC458EF024B05F5 /* H264ProxyEncoder.swift */; };
+		B36F328A1EEEC6F8E59DE30F /* MetadataParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D726C7463B1A2AE0812C7FC /* MetadataParser.swift */; };
+		98F9FD4ABCF38A51C272595E /* PrewarmScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4BF8DBA5CF7EE63185AA569 /* PrewarmScheduler.swift */; };
+		04D27B59CEEF73FF6B2C672A /* PreviewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA84A8881AB296AC733C0D8 /* PreviewLayout.swift */; };
+		A9E658F3440113DF83C5C3BE /* ProxyStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C385D32B1F3931C62F8DBAB /* ProxyStatus.swift */; };
+		CD02AF575F16C868F2C00E6E /* BRAWDServiceCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC341C8D4263E12C1F3D6255 /* BRAWDServiceCoreTests.swift */; };
+		F2F6CD515D6B36E6300CE3E1 /* CacheSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD76465ACF0ADDA70B5E88BD /* CacheSettingsTests.swift */; };
+		4C1CEFF60226A9AA1165960B /* CacheStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EDBC5753D968AA6627B204E /* CacheStoreTests.swift */; };
+		43E02F44EA0DAD7FEF3F9841 /* DecoderBridgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCE8ED095F14783366D540BA /* DecoderBridgeTests.swift */; };
+		6FE8E2EE9112F509A09E701B /* ExtensionDiscoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1765A8A8AE22B73B64092D70 /* ExtensionDiscoveryTests.swift */; };
+		CD79A1044E86EAE62B5041F9 /* H264ProxyEncoderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D33531F7CD9589A6C18617EB /* H264ProxyEncoderTests.swift */; };
+		3F85B0C1F0F2CE4C29AAA9CB /* MetadataParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AE3D7CC569425E99F63343 /* MetadataParserTests.swift */; };
+		D69B4B0DC148110B7508884A /* PrewarmSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545264490D38D15BBCEE372F /* PrewarmSchedulerTests.swift */; };
+		1705BA052DBF9E3247F13DD0 /* PreviewLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C60885F191D1CA95C9F8726D /* PreviewLayoutTests.swift */; };
+		9E4E7961F2E6B45372ED8DC5 /* TwoStageProxyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CEFDD707E614792DA9615E1 /* TwoStageProxyTests.swift */; };
+		A5020000000000000000000B /* AudioDownmixerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000003 /* AudioDownmixerTests.swift */; };
+		A5020000000000000000000C /* BRAWDServiceManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000004 /* BRAWDServiceManagerTests.swift */; };
+		A5020000000000000000000D /* TCCFileHandleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50100000000000000000005 /* TCCFileHandleTests.swift */; };
+		A60200000000000000000001 /* FileHandleAssetResourceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000001 /* FileHandleAssetResourceLoader.swift */; };
+		A60200000000000000000002 /* FileHandleAssetResourceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000001 /* FileHandleAssetResourceLoader.swift */; };
+		A60200000000000000000003 /* FileHandleAssetResourceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000001 /* FileHandleAssetResourceLoader.swift */; };
+		A60200000000000000000004 /* FileHandleAssetResourceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000001 /* FileHandleAssetResourceLoader.swift */; };
+		A60200000000000000000005 /* FileHandleAssetResourceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000001 /* FileHandleAssetResourceLoader.swift */; };
+		A60200000000000000000006 /* FileHandleAssetResourceLoaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000002 /* FileHandleAssetResourceLoaderTests.swift */; };
+		A60200000000000000000007 /* MenuBarStatusFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000003 /* MenuBarStatusFormatter.swift */; };
+		A60200000000000000000008 /* MenuBarStatusFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000003 /* MenuBarStatusFormatter.swift */; };
+		A60200000000000000000009 /* MenuBarStatusFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000003 /* MenuBarStatusFormatter.swift */; };
+		A6020000000000000000000A /* MenuBarStatusFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000003 /* MenuBarStatusFormatter.swift */; };
+		A6020000000000000000000B /* MenuBarStatusFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000003 /* MenuBarStatusFormatter.swift */; };
+		A6020000000000000000000C /* MenuBarPresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60100000000000000000004 /* MenuBarPresentationTests.swift */; };
+		CF9DB8B9F4EDE422CEDD7F1D /* BRAWPreviewExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 56E5E3862AD9D08859657787 /* BRAWPreviewExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, CodeSignOnCopy, ); }; };
+		5FD440C55B670AC1519A6AA0 /* BRAWThumbnailExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 43D02EB398E1E494F3287DB5 /* BRAWThumbnailExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, CodeSignOnCopy, ); }; };
+		3A93330A3073EF56D66D3BC2 /* BRAWD.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = F97CE1CE47E14DB02092C82D /* BRAWD.xpc */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CAAF122B8E990FC5695FFDA8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BF9BF1DD854016C3C3A8DA73 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9003AB1FA349EA9339E66ADE;
+			remoteInfo = BRAWPreviewExtension;
+		};
+		98FD49674DC99300FF828F2F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BF9BF1DD854016C3C3A8DA73 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D2DCD73D8A9559EB18530ACC;
+			remoteInfo = BRAWThumbnailExtension;
+		};
+		77502537A1A2853D419EB16D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BF9BF1DD854016C3C3A8DA73 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B6EC2F03AF6DA996096FA3DE;
+			remoteInfo = BRAWD;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B1B9C18D5C0A4DA556975174 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CF9DB8B9F4EDE422CEDD7F1D /* BRAWPreviewExtension.appex in Embed App Extensions */,
+				5FD440C55B670AC1519A6AA0 /* BRAWThumbnailExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45742A19CD65CD063DE8A66F /* Embed XPC Services */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "Contents/XPCServices";
+			dstSubfolderSpec = 1;
+			files = (
+				3A93330A3073EF56D66D3BC2 /* BRAWD.xpc in Embed XPC Services */,
+			);
+			name = "Embed XPC Services";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		9F8DFEEDE5A9203C6704768A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = app/Info.plist; sourceTree = "<group>"; };
+		B6C80EFB98DCB4518CF2FFC1 /* MacBRAWPreview.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = MacBRAWPreview.entitlements; path = app/MacBRAWPreview.entitlements; sourceTree = "<group>"; };
+		9A32C3A447E31CC5F53F5FCA /* MacBRAWPreviewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MacBRAWPreviewApp.swift; path = app/MacBRAWPreviewApp.swift; sourceTree = "<group>"; };
+		A60100000000000000000005 /* MenuBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MenuBarController.swift; path = app/MenuBarController.swift; sourceTree = "<group>"; };
+		A60100000000000000000006 /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PreferencesView.swift; path = app/PreferencesView.swift; sourceTree = "<group>"; };
+		A60100000000000000000007 /* PreferencesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PreferencesViewModel.swift; path = app/PreferencesViewModel.swift; sourceTree = "<group>"; };
+		A60100000000000000000008 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; name = AppIcon.icns; path = app/AppIcon.icns; sourceTree = "<group>"; };
+		0192E5B18C6363A59D7A78C7 /* braw_decode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = braw_decode.h; path = decoder/include/braw_decode.h; sourceTree = "<group>"; };
+		9B6DFFA495111B995D58FF09 /* BRAWPreviewExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = BRAWPreviewExtension.entitlements; path = extensions/preview/BRAWPreviewExtension.entitlements; sourceTree = "<group>"; };
+		91C85F9B15E2AF3422127D2E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = extensions/preview/Info.plist; sourceTree = "<group>"; };
+		6D40D64F0898FF8FECF37D02 /* PreviewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PreviewViewController.swift; path = extensions/preview/PreviewViewController.swift; sourceTree = "<group>"; };
+		FAF58860BD55BB57E63986C4 /* BRAWThumbnailExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = BRAWThumbnailExtension.entitlements; path = extensions/thumbnail/BRAWThumbnailExtension.entitlements; sourceTree = "<group>"; };
+		A48272C9A726E1302E5B90ED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = extensions/thumbnail/Info.plist; sourceTree = "<group>"; };
+		191F1DA32FBFC8A8922F3B04 /* ThumbnailProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ThumbnailProvider.swift; path = extensions/thumbnail/ThumbnailProvider.swift; sourceTree = "<group>"; };
+		A50100000000000000000001 /* AudioDownmixer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioDownmixer.swift; path = shared/AudioDownmixer.swift; sourceTree = "<group>"; };
+		A50100000000000000000002 /* BRAWDServiceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BRAWDServiceManager.swift; path = shared/BRAWDServiceManager.swift; sourceTree = "<group>"; };
+		B212EBA7CDED849FEB28B3A0 /* BRAWDClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BRAWDClient.swift; path = shared/BRAWDClient.swift; sourceTree = "<group>"; };
+		C4D6818A102D53BDFE57F73A /* BRAWDProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BRAWDProtocol.swift; path = shared/BRAWDProtocol.swift; sourceTree = "<group>"; };
+		C62D32913D8EA9BAA5E6E31F /* BRAWDServiceCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BRAWDServiceCore.swift; path = shared/BRAWDServiceCore.swift; sourceTree = "<group>"; };
+		1750C8210AE6087145BDEDD0 /* CacheSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CacheSettings.swift; path = shared/CacheSettings.swift; sourceTree = "<group>"; };
+		E0A8B2F294123ADBBEA06939 /* CacheStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CacheStore.swift; path = shared/CacheStore.swift; sourceTree = "<group>"; };
+		586EF174BB6191AF266FC189 /* DecoderBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DecoderBridge.swift; path = shared/DecoderBridge.swift; sourceTree = "<group>"; };
+		1018EAB863A513120B03CB7B /* ExtensionDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExtensionDiscovery.swift; path = shared/ExtensionDiscovery.swift; sourceTree = "<group>"; };
+		A60100000000000000000001 /* FileHandleAssetResourceLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FileHandleAssetResourceLoader.swift; path = shared/FileHandleAssetResourceLoader.swift; sourceTree = "<group>"; };
+		F3A68A381DC458EF024B05F5 /* H264ProxyEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = H264ProxyEncoder.swift; path = shared/H264ProxyEncoder.swift; sourceTree = "<group>"; };
+		2D726C7463B1A2AE0812C7FC /* MetadataParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MetadataParser.swift; path = shared/MetadataParser.swift; sourceTree = "<group>"; };
+		A60100000000000000000003 /* MenuBarStatusFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MenuBarStatusFormatter.swift; path = shared/MenuBarStatusFormatter.swift; sourceTree = "<group>"; };
+		FDA84A8881AB296AC733C0D8 /* PreviewLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PreviewLayout.swift; path = shared/PreviewLayout.swift; sourceTree = "<group>"; };
+		C4BF8DBA5CF7EE63185AA569 /* PrewarmScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PrewarmScheduler.swift; path = shared/PrewarmScheduler.swift; sourceTree = "<group>"; };
+		3C385D32B1F3931C62F8DBAB /* ProxyStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProxyStatus.swift; path = shared/ProxyStatus.swift; sourceTree = "<group>"; };
+		EC341C8D4263E12C1F3D6255 /* BRAWDServiceCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BRAWDServiceCoreTests.swift; path = tests/BRAWDServiceCoreTests.swift; sourceTree = "<group>"; };
+		CD76465ACF0ADDA70B5E88BD /* CacheSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CacheSettingsTests.swift; path = tests/CacheSettingsTests.swift; sourceTree = "<group>"; };
+		3EDBC5753D968AA6627B204E /* CacheStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CacheStoreTests.swift; path = tests/CacheStoreTests.swift; sourceTree = "<group>"; };
+		BCE8ED095F14783366D540BA /* DecoderBridgeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DecoderBridgeTests.swift; path = tests/DecoderBridgeTests.swift; sourceTree = "<group>"; };
+		1765A8A8AE22B73B64092D70 /* ExtensionDiscoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExtensionDiscoveryTests.swift; path = tests/ExtensionDiscoveryTests.swift; sourceTree = "<group>"; };
+		D33531F7CD9589A6C18617EB /* H264ProxyEncoderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = H264ProxyEncoderTests.swift; path = tests/H264ProxyEncoderTests.swift; sourceTree = "<group>"; };
+		F3AE3D7CC569425E99F63343 /* MetadataParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MetadataParserTests.swift; path = tests/MetadataParserTests.swift; sourceTree = "<group>"; };
+		C60885F191D1CA95C9F8726D /* PreviewLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PreviewLayoutTests.swift; path = tests/PreviewLayoutTests.swift; sourceTree = "<group>"; };
+		545264490D38D15BBCEE372F /* PrewarmSchedulerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PrewarmSchedulerTests.swift; path = tests/PrewarmSchedulerTests.swift; sourceTree = "<group>"; };
+		0CEFDD707E614792DA9615E1 /* TwoStageProxyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TwoStageProxyTests.swift; path = tests/TwoStageProxyTests.swift; sourceTree = "<group>"; };
+		A50100000000000000000003 /* AudioDownmixerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioDownmixerTests.swift; path = tests/AudioDownmixerTests.swift; sourceTree = "<group>"; };
+		A50100000000000000000004 /* BRAWDServiceManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BRAWDServiceManagerTests.swift; path = tests/BRAWDServiceManagerTests.swift; sourceTree = "<group>"; };
+		A50100000000000000000005 /* TCCFileHandleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TCCFileHandleTests.swift; path = tests/TCCFileHandleTests.swift; sourceTree = "<group>"; };
+		A60100000000000000000002 /* FileHandleAssetResourceLoaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FileHandleAssetResourceLoaderTests.swift; path = tests/FileHandleAssetResourceLoaderTests.swift; sourceTree = "<group>"; };
+		A60100000000000000000004 /* MenuBarPresentationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MenuBarPresentationTests.swift; path = tests/MenuBarPresentationTests.swift; sourceTree = "<group>"; };
+		C19CBCF10C035A603C2B4A4B /* BRAWD-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "BRAWD-Bridging-Header.h"; path = "xpc/BRAWD-Bridging-Header.h"; sourceTree = "<group>"; };
+		813A8854736E9B46A62E033E /* BRAWD.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = BRAWD.entitlements; path = xpc/BRAWD.entitlements; sourceTree = "<group>"; };
+		58EBB73D1F315F4AB366C46C /* BRAWDServiceDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BRAWDServiceDelegate.swift; path = xpc/BRAWDServiceDelegate.swift; sourceTree = "<group>"; };
+		B1AA4181B63AE042489A30B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = xpc/Info.plist; sourceTree = "<group>"; };
+		79258A3A2E603AC6733BBFA2 /* RealBRAWDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RealBRAWDecoder.swift; path = xpc/RealBRAWDecoder.swift; sourceTree = "<group>"; };
+		6FA206C5E9B23B5ADE755289 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = main.swift; path = xpc/main.swift; sourceTree = "<group>"; };
+		F97CE1CE47E14DB02092C82D /* BRAWD.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = "0"; path = BRAWD.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
+		56E5E3862AD9D08859657787 /* BRAWPreviewExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = "0"; path = BRAWPreviewExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		43D02EB398E1E494F3287DB5 /* BRAWThumbnailExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = "0"; path = BRAWThumbnailExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0BD6782FA975E18723F713AF /* BRAW Preview.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = "0"; path = "BRAW Preview.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D069D63B474513791E404EA0 /* MacBRAWPreviewTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = "0"; path = MacBRAWPreviewTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C6585AFD1EEA085FF678DE68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A19EFC8AA274D4AB2595A63 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9097A5910BB2FBC12AC26E6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		07A9C99C6C52DE0D675A201A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0B6A4B4177C8EBC4F938EBFB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9C3925A1C58D23473F08CCC0 = {
+			isa = PBXGroup;
+			children = (
+				7A6860A1A04070265E6C4DE6 /* shared */,
+				CF8D0BD4B75E8C2C174692A5 /* app */,
+				145E8CF8479566FE9B2A39B3 /* extensions */,
+				65AFAB1E5014D576F35FA669 /* xpc */,
+				EEFE21A1443933CA4DE017DA /* tests */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7A6860A1A04070265E6C4DE6 /* shared */ = {
+			isa = PBXGroup;
+			children = (
+				A50100000000000000000001 /* AudioDownmixer.swift */,
+				B212EBA7CDED849FEB28B3A0 /* BRAWDClient.swift */,
+				C4D6818A102D53BDFE57F73A /* BRAWDProtocol.swift */,
+				C62D32913D8EA9BAA5E6E31F /* BRAWDServiceCore.swift */,
+				A50100000000000000000002 /* BRAWDServiceManager.swift */,
+				1750C8210AE6087145BDEDD0 /* CacheSettings.swift */,
+				E0A8B2F294123ADBBEA06939 /* CacheStore.swift */,
+				586EF174BB6191AF266FC189 /* DecoderBridge.swift */,
+				1018EAB863A513120B03CB7B /* ExtensionDiscovery.swift */,
+				A60100000000000000000001 /* FileHandleAssetResourceLoader.swift */,
+				F3A68A381DC458EF024B05F5 /* H264ProxyEncoder.swift */,
+				2D726C7463B1A2AE0812C7FC /* MetadataParser.swift */,
+				A60100000000000000000003 /* MenuBarStatusFormatter.swift */,
+				C4BF8DBA5CF7EE63185AA569 /* PrewarmScheduler.swift */,
+				FDA84A8881AB296AC733C0D8 /* PreviewLayout.swift */,
+				3C385D32B1F3931C62F8DBAB /* ProxyStatus.swift */,
+			);
+			name = shared;
+			sourceTree = "<group>";
+		};
+		CF8D0BD4B75E8C2C174692A5 /* app */ = {
+			isa = PBXGroup;
+			children = (
+				9A32C3A447E31CC5F53F5FCA /* MacBRAWPreviewApp.swift */,
+				A60100000000000000000005 /* MenuBarController.swift */,
+				A60100000000000000000006 /* PreferencesView.swift */,
+				A60100000000000000000007 /* PreferencesViewModel.swift */,
+				A60100000000000000000008 /* AppIcon.icns */,
+				9F8DFEEDE5A9203C6704768A /* Info.plist */,
+				B6C80EFB98DCB4518CF2FFC1 /* MacBRAWPreview.entitlements */,
+			);
+			name = app;
+			sourceTree = "<group>";
+		};
+		145E8CF8479566FE9B2A39B3 /* extensions */ = {
+			isa = PBXGroup;
+			children = (
+				6FE63329036664FEAF5BDB72 /* preview */,
+				20981F2E47D0DF41609F7301 /* thumbnail */,
+			);
+			name = extensions;
+			sourceTree = "<group>";
+		};
+		6FE63329036664FEAF5BDB72 /* preview */ = {
+			isa = PBXGroup;
+			children = (
+				6D40D64F0898FF8FECF37D02 /* PreviewViewController.swift */,
+				91C85F9B15E2AF3422127D2E /* Info.plist */,
+				9B6DFFA495111B995D58FF09 /* BRAWPreviewExtension.entitlements */,
+			);
+			name = preview;
+			sourceTree = "<group>";
+		};
+		20981F2E47D0DF41609F7301 /* thumbnail */ = {
+			isa = PBXGroup;
+			children = (
+				191F1DA32FBFC8A8922F3B04 /* ThumbnailProvider.swift */,
+				A48272C9A726E1302E5B90ED /* Info.plist */,
+				FAF58860BD55BB57E63986C4 /* BRAWThumbnailExtension.entitlements */,
+			);
+			name = thumbnail;
+			sourceTree = "<group>";
+		};
+		65AFAB1E5014D576F35FA669 /* xpc */ = {
+			isa = PBXGroup;
+			children = (
+				58EBB73D1F315F4AB366C46C /* BRAWDServiceDelegate.swift */,
+				79258A3A2E603AC6733BBFA2 /* RealBRAWDecoder.swift */,
+				6FA206C5E9B23B5ADE755289 /* main.swift */,
+				C19CBCF10C035A603C2B4A4B /* BRAWD-Bridging-Header.h */,
+				B1AA4181B63AE042489A30B4 /* Info.plist */,
+				813A8854736E9B46A62E033E /* BRAWD.entitlements */,
+				0192E5B18C6363A59D7A78C7 /* braw_decode.h */,
+			);
+			name = xpc;
+			sourceTree = "<group>";
+		};
+		EEFE21A1443933CA4DE017DA /* tests */ = {
+			isa = PBXGroup;
+			children = (
+				A50100000000000000000003 /* AudioDownmixerTests.swift */,
+				EC341C8D4263E12C1F3D6255 /* BRAWDServiceCoreTests.swift */,
+				A50100000000000000000004 /* BRAWDServiceManagerTests.swift */,
+				CD76465ACF0ADDA70B5E88BD /* CacheSettingsTests.swift */,
+				3EDBC5753D968AA6627B204E /* CacheStoreTests.swift */,
+				BCE8ED095F14783366D540BA /* DecoderBridgeTests.swift */,
+				1765A8A8AE22B73B64092D70 /* ExtensionDiscoveryTests.swift */,
+				D33531F7CD9589A6C18617EB /* H264ProxyEncoderTests.swift */,
+				F3AE3D7CC569425E99F63343 /* MetadataParserTests.swift */,
+				545264490D38D15BBCEE372F /* PrewarmSchedulerTests.swift */,
+				C60885F191D1CA95C9F8726D /* PreviewLayoutTests.swift */,
+				A50100000000000000000005 /* TCCFileHandleTests.swift */,
+				A60100000000000000000002 /* FileHandleAssetResourceLoaderTests.swift */,
+				A60100000000000000000004 /* MenuBarPresentationTests.swift */,
+				0CEFDD707E614792DA9615E1 /* TwoStageProxyTests.swift */,
+			);
+			name = tests;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0BD6782FA975E18723F713AF /* BRAW Preview.app */,
+				56E5E3862AD9D08859657787 /* BRAWPreviewExtension.appex */,
+				43D02EB398E1E494F3287DB5 /* BRAWThumbnailExtension.appex */,
+				F97CE1CE47E14DB02092C82D /* BRAWD.xpc */,
+				D069D63B474513791E404EA0 /* MacBRAWPreviewTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D35EA13EEF05F9B0BF8AB5A0 /* MacBRAWPreview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46ACA0C673D24D4890A34737 /* Build configuration list for PBXNativeTarget "MacBRAWPreview" */;
+			buildPhases = (
+				A62D901427A468CC39396E14 /* Sources */,
+				C6585AFD1EEA085FF678DE68 /* Frameworks */,
+				A60300000000000000000001 /* Resources */,
+				B1B9C18D5C0A4DA556975174 /* Embed App Extensions */,
+				45742A19CD65CD063DE8A66F /* Embed XPC Services */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B2094CCAB69CFFCA8A9B773E /* PBXTargetDependency */,
+				CCB45AD0719DCDCD653227D0 /* PBXTargetDependency */,
+				B05842EBDF0219C7B5F4A1F1 /* PBXTargetDependency */,
+			);
+			name = MacBRAWPreview;
+			productName = MacBRAWPreview;
+			productReference = 0BD6782FA975E18723F713AF /* BRAW Preview.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9003AB1FA349EA9339E66ADE /* BRAWPreviewExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 001893F585C954C6DE7B2805 /* Build configuration list for PBXNativeTarget "BRAWPreviewExtension" */;
+			buildPhases = (
+				3B473249064A04695C061D9E /* Sources */,
+				3A19EFC8AA274D4AB2595A63 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BRAWPreviewExtension;
+			productName = BRAWPreviewExtension;
+			productReference = 56E5E3862AD9D08859657787 /* BRAWPreviewExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D2DCD73D8A9559EB18530ACC /* BRAWThumbnailExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 32989D255537CB571CB39B6E /* Build configuration list for PBXNativeTarget "BRAWThumbnailExtension" */;
+			buildPhases = (
+				C27F164A1045B10F006461D1 /* Sources */,
+				9097A5910BB2FBC12AC26E6B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BRAWThumbnailExtension;
+			productName = BRAWThumbnailExtension;
+			productReference = 43D02EB398E1E494F3287DB5 /* BRAWThumbnailExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B6EC2F03AF6DA996096FA3DE /* BRAWD */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A0F15D914734B80FE238591 /* Build configuration list for PBXNativeTarget "BRAWD" */;
+			buildPhases = (
+				B98D74D0D158CA5288A3B0C9 /* Build libbrawdecode.a */,
+				DE8031CB65D54ABC6E0E97C2 /* Sources */,
+				07A9C99C6C52DE0D675A201A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BRAWD;
+			productName = BRAWD;
+			productReference = F97CE1CE47E14DB02092C82D /* BRAWD.xpc */;
+			productType = "com.apple.product-type.xpc-service";
+		};
+		28EC298E351997DF3EC4901E /* MacBRAWPreviewTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CBB0D825478C2707B61A8359 /* Build configuration list for PBXNativeTarget "MacBRAWPreviewTests" */;
+			buildPhases = (
+				245ED0045B13B45E21572427 /* Sources */,
+				0B6A4B4177C8EBC4F938EBFB /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacBRAWPreviewTests;
+			productName = MacBRAWPreviewTests;
+			productReference = D069D63B474513791E404EA0 /* MacBRAWPreviewTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BF9BF1DD854016C3C3A8DA73 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "MacBRAWPreview" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9C3925A1C58D23473F08CCC0;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D35EA13EEF05F9B0BF8AB5A0 /* MacBRAWPreview */,
+				9003AB1FA349EA9339E66ADE /* BRAWPreviewExtension */,
+				D2DCD73D8A9559EB18530ACC /* BRAWThumbnailExtension */,
+				B6EC2F03AF6DA996096FA3DE /* BRAWD */,
+				28EC298E351997DF3EC4901E /* MacBRAWPreviewTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A60300000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A60200000000000000000010 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		B98D74D0D158CA5288A3B0C9 /* Build libbrawdecode.a */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/decoder/Makefile",
+				"$(SRCROOT)/decoder/include/braw_decode.h",
+				"$(SRCROOT)/decoder/src/braw_c_api.cpp",
+			);
+			name = "Build libbrawdecode.a";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/decoder/build/libbrawdecode.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\nexport PATH=\"/usr/bin:/bin:/usr/sbin:/sbin:${PATH:-}\"\nenv -u SDK_DIR make -C \"${SRCROOT}/decoder\" BRAW_ARCHS=\"${ARCHS:-}\" lib\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A62D901427A468CC39396E14 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50200000000000000000001 /* AudioDownmixer.swift in Sources */,
+				A50200000000000000000006 /* BRAWDServiceManager.swift in Sources */,
+				4BB6A7C56EBB2DC218DB1CD9 /* BRAWDClient.swift in Sources */,
+				9276FF285B60DEFA71E0CDC5 /* BRAWDProtocol.swift in Sources */,
+				912EB9316E933F890F074273 /* BRAWDServiceCore.swift in Sources */,
+				38B4224DCB1B27392748AA45 /* CacheSettings.swift in Sources */,
+				43C188C633745700A7B2659B /* CacheStore.swift in Sources */,
+				7FC3AB89D5AF2D086024464A /* DecoderBridge.swift in Sources */,
+				72C33CE2F1D078EBC5C1762E /* ExtensionDiscovery.swift in Sources */,
+				FA4F76B9C8B63CEE4839A40F /* H264ProxyEncoder.swift in Sources */,
+				605B69D0B31C6A6CC30B0213 /* MetadataParser.swift in Sources */,
+				6AF667E98B7302C8292E2741 /* PrewarmScheduler.swift in Sources */,
+				605CEDA6F2FE7D65032691D9 /* PreviewLayout.swift in Sources */,
+				F1A848FB50CFE8519EB31C57 /* ProxyStatus.swift in Sources */,
+				A60200000000000000000001 /* FileHandleAssetResourceLoader.swift in Sources */,
+				A60200000000000000000007 /* MenuBarStatusFormatter.swift in Sources */,
+				8C2E6D46BD16709C79A30778 /* MacBRAWPreviewApp.swift in Sources */,
+				A6020000000000000000000D /* MenuBarController.swift in Sources */,
+				A6020000000000000000000E /* PreferencesView.swift in Sources */,
+				A6020000000000000000000F /* PreferencesViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B473249064A04695C061D9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50200000000000000000002 /* AudioDownmixer.swift in Sources */,
+				A50200000000000000000007 /* BRAWDServiceManager.swift in Sources */,
+				AC484E20427FB80D9B6057AB /* BRAWDClient.swift in Sources */,
+				D8AAD4BA18F6480706BA2F8A /* BRAWDProtocol.swift in Sources */,
+				090D2C32BD1E66CC756C4163 /* BRAWDServiceCore.swift in Sources */,
+				E8020A32BE42BAA77859C282 /* CacheSettings.swift in Sources */,
+				07E362C13084EDAB5AD04B1D /* CacheStore.swift in Sources */,
+				0F7412E8BE1A73328DB53236 /* DecoderBridge.swift in Sources */,
+				FB4B65D926D0CB13464E1146 /* ExtensionDiscovery.swift in Sources */,
+				C66CED87ADDB9A66A45B2631 /* H264ProxyEncoder.swift in Sources */,
+				372B217457B8065E6AF57499 /* MetadataParser.swift in Sources */,
+				F79370ACB7BE50A8F353200E /* PrewarmScheduler.swift in Sources */,
+				32BFF40D016F7F1C703F5163 /* PreviewLayout.swift in Sources */,
+				97987709B32E2FCFE770AE8E /* ProxyStatus.swift in Sources */,
+				A60200000000000000000002 /* FileHandleAssetResourceLoader.swift in Sources */,
+				A60200000000000000000008 /* MenuBarStatusFormatter.swift in Sources */,
+				7A6B0A6AD8356ABD50AFB83C /* PreviewViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C27F164A1045B10F006461D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50200000000000000000003 /* AudioDownmixer.swift in Sources */,
+				A50200000000000000000008 /* BRAWDServiceManager.swift in Sources */,
+				E5930C590AE23963DF23BF33 /* BRAWDClient.swift in Sources */,
+				D56EB5FA00922BFD9529F7ED /* BRAWDProtocol.swift in Sources */,
+				0A8A37CD7E5D712C628A2910 /* BRAWDServiceCore.swift in Sources */,
+				1F02FB4026F0916B170B883F /* CacheSettings.swift in Sources */,
+				9F8B98FDC3ECDB1F6FAA9B2E /* CacheStore.swift in Sources */,
+				0F43C78FF25CADB8D6D04FA5 /* DecoderBridge.swift in Sources */,
+				D59EF447418400789A34663E /* ExtensionDiscovery.swift in Sources */,
+				D7E83E2C0536EBB060CC83D1 /* H264ProxyEncoder.swift in Sources */,
+				22169E44436032206322C4B3 /* MetadataParser.swift in Sources */,
+				92F9D616B0181CE5957CF60D /* PrewarmScheduler.swift in Sources */,
+				8627DB894F52DAF88A1C6704 /* PreviewLayout.swift in Sources */,
+				D0B17DEC0E7BAB1A73E17DF9 /* ProxyStatus.swift in Sources */,
+				A60200000000000000000003 /* FileHandleAssetResourceLoader.swift in Sources */,
+				A60200000000000000000009 /* MenuBarStatusFormatter.swift in Sources */,
+				0AA1BE5980B46593B17987B4 /* ThumbnailProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE8031CB65D54ABC6E0E97C2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50200000000000000000004 /* AudioDownmixer.swift in Sources */,
+				A50200000000000000000009 /* BRAWDServiceManager.swift in Sources */,
+				FE603868AB989AE364EA3CA2 /* BRAWDClient.swift in Sources */,
+				8A952B12BBE59AAEC4716727 /* BRAWDProtocol.swift in Sources */,
+				D89FA81CA24B64A4347CBEC2 /* BRAWDServiceCore.swift in Sources */,
+				A93972900C7AD094C5A677BA /* CacheSettings.swift in Sources */,
+				49D8CB6EDB1C6B11E9A56195 /* CacheStore.swift in Sources */,
+				35B40D6BEF611292F18C8324 /* DecoderBridge.swift in Sources */,
+				B604555C2A46EBA59D1F5930 /* ExtensionDiscovery.swift in Sources */,
+				F4B2E8058B56CD4C9FAB0989 /* H264ProxyEncoder.swift in Sources */,
+				F356873A8D1B9AD9A3CB68A7 /* MetadataParser.swift in Sources */,
+				B0CA967ECD91CBFCCBDB51A1 /* PrewarmScheduler.swift in Sources */,
+				2810A4EC98C8EAE3777A653C /* PreviewLayout.swift in Sources */,
+				CBF331B6DD692E78FA3C3BBD /* ProxyStatus.swift in Sources */,
+				A60200000000000000000004 /* FileHandleAssetResourceLoader.swift in Sources */,
+				A6020000000000000000000A /* MenuBarStatusFormatter.swift in Sources */,
+				45E0BA52EA5E6347A5DE597D /* BRAWDServiceDelegate.swift in Sources */,
+				38827478DD09954254C24516 /* RealBRAWDecoder.swift in Sources */,
+				312869F4FEE6D47BEA730B59 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		245ED0045B13B45E21572427 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A50200000000000000000005 /* AudioDownmixer.swift in Sources */,
+				A5020000000000000000000A /* BRAWDServiceManager.swift in Sources */,
+				DA43BD9D7C1F43DFDF9028EE /* BRAWDClient.swift in Sources */,
+				A4ECECC1A720CBC99191E5BB /* BRAWDProtocol.swift in Sources */,
+				CF8A6E0D7E84CC86A69D269F /* BRAWDServiceCore.swift in Sources */,
+				289E4D56DFC22EF1CAF97C93 /* CacheSettings.swift in Sources */,
+				0B05C516D2AAED8899E373A9 /* CacheStore.swift in Sources */,
+				E34277010564F77DEA051A8C /* DecoderBridge.swift in Sources */,
+				7DE91B7DA20AE3C05E145F68 /* ExtensionDiscovery.swift in Sources */,
+				DB5AD7277FEBFD14915E4674 /* H264ProxyEncoder.swift in Sources */,
+				B36F328A1EEEC6F8E59DE30F /* MetadataParser.swift in Sources */,
+				98F9FD4ABCF38A51C272595E /* PrewarmScheduler.swift in Sources */,
+				04D27B59CEEF73FF6B2C672A /* PreviewLayout.swift in Sources */,
+				A9E658F3440113DF83C5C3BE /* ProxyStatus.swift in Sources */,
+				A60200000000000000000005 /* FileHandleAssetResourceLoader.swift in Sources */,
+				A6020000000000000000000B /* MenuBarStatusFormatter.swift in Sources */,
+				CD02AF575F16C868F2C00E6E /* BRAWDServiceCoreTests.swift in Sources */,
+				F2F6CD515D6B36E6300CE3E1 /* CacheSettingsTests.swift in Sources */,
+				4C1CEFF60226A9AA1165960B /* CacheStoreTests.swift in Sources */,
+				43E02F44EA0DAD7FEF3F9841 /* DecoderBridgeTests.swift in Sources */,
+				6FE8E2EE9112F509A09E701B /* ExtensionDiscoveryTests.swift in Sources */,
+				CD79A1044E86EAE62B5041F9 /* H264ProxyEncoderTests.swift in Sources */,
+				3F85B0C1F0F2CE4C29AAA9CB /* MetadataParserTests.swift in Sources */,
+				D69B4B0DC148110B7508884A /* PrewarmSchedulerTests.swift in Sources */,
+				1705BA052DBF9E3247F13DD0 /* PreviewLayoutTests.swift in Sources */,
+				9E4E7961F2E6B45372ED8DC5 /* TwoStageProxyTests.swift in Sources */,
+				A5020000000000000000000B /* AudioDownmixerTests.swift in Sources */,
+				A5020000000000000000000C /* BRAWDServiceManagerTests.swift in Sources */,
+				A5020000000000000000000D /* TCCFileHandleTests.swift in Sources */,
+				A60200000000000000000006 /* FileHandleAssetResourceLoaderTests.swift in Sources */,
+				A6020000000000000000000C /* MenuBarPresentationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B2094CCAB69CFFCA8A9B773E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9003AB1FA349EA9339E66ADE /* BRAWPreviewExtension */;
+			targetProxy = CAAF122B8E990FC5695FFDA8 /* PBXContainerItemProxy */;
+		};
+		CCB45AD0719DCDCD653227D0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D2DCD73D8A9559EB18530ACC /* BRAWThumbnailExtension */;
+			targetProxy = 98FD49674DC99300FF828F2F /* PBXContainerItemProxy */;
+		};
+		B05842EBDF0219C7B5F4A1F1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B6EC2F03AF6DA996096FA3DE /* BRAWD */;
+			targetProxy = 77502537A1A2853D419EB16D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "1";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = "0";
+				MACOSX_DEPLOYMENT_TARGET = "15.0";
+				MARKETING_VERSION = "0.1.0";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					DEBUG,
+					"$(inherited)",
+				);
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = "1";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				MACOSX_DEPLOYMENT_TARGET = "15.0";
+				MARKETING_VERSION = "0.1.0";
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = "6.0";
+			};
+			name = Release;
+		};
+		520C46CABFC2891454EDB26B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = app/MacBRAWPreview.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = app/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreview;
+				PRODUCT_NAME = "BRAW Preview";
+			};
+			name = Debug;
+		};
+		1C860D954AEF024D95683709 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = app/MacBRAWPreview.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = app/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreview;
+				PRODUCT_NAME = "BRAW Preview";
+			};
+			name = Release;
+		};
+		01C3783D1B5FA801D6727DBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = extensions/preview/BRAWPreviewExtension.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = extensions/preview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreview.PreviewExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		603E802CDCFEB4ADB3A502E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = extensions/preview/BRAWPreviewExtension.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = extensions/preview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreview.PreviewExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		5D498FD09F75131C786AFAFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = extensions/thumbnail/BRAWThumbnailExtension.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = extensions/thumbnail/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreview.ThumbnailExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		F12ADD2E5E4EE639618137F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = extensions/thumbnail/BRAWThumbnailExtension.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = extensions/thumbnail/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreview.ThumbnailExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		27746F52C2C4F0C1902557B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = xpc/BRAWD.entitlements;
+				ENABLE_APP_SANDBOX = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/decoder/include",
+				);
+				INFOPLIST_FILE = xpc/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/decoder/build",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lbrawdecode",
+					"-lc++",
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					CoreVideo,
+					"-framework",
+					VideoToolbox,
+					"-framework",
+					Accelerate,
+					"-framework",
+					AudioToolbox,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreview.BRAWD;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "xpc/BRAWD-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		B0E7DD2E95C4A830740BFF37 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = xpc/BRAWD.entitlements;
+				ENABLE_APP_SANDBOX = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/decoder/include",
+				);
+				INFOPLIST_FILE = xpc/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/decoder/build",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lbrawdecode",
+					"-lc++",
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					CoreVideo,
+					"-framework",
+					VideoToolbox,
+					"-framework",
+					Accelerate,
+					"-framework",
+					AudioToolbox,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreview.BRAWD;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "xpc/BRAWD-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		BA7F04191329A1884580A4F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreviewTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		EA1066318F5E82C1ED4ADF41 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lulamov.BRAWPreviewTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "MacBRAWPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46ACA0C673D24D4890A34737 /* Build configuration list for PBXNativeTarget "MacBRAWPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				520C46CABFC2891454EDB26B /* Debug */,
+				1C860D954AEF024D95683709 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		001893F585C954C6DE7B2805 /* Build configuration list for PBXNativeTarget "BRAWPreviewExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01C3783D1B5FA801D6727DBA /* Debug */,
+				603E802CDCFEB4ADB3A502E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		32989D255537CB571CB39B6E /* Build configuration list for PBXNativeTarget "BRAWThumbnailExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D498FD09F75131C786AFAFA /* Debug */,
+				F12ADD2E5E4EE639618137F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A0F15D914734B80FE238591 /* Build configuration list for PBXNativeTarget "BRAWD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27746F52C2C4F0C1902557B3 /* Debug */,
+				B0E7DD2E95C4A830740BFF37 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CBB0D825478C2707B61A8359 /* Build configuration list for PBXNativeTarget "MacBRAWPreviewTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA7F04191329A1884580A4F3 /* Debug */,
+				EA1066318F5E82C1ED4ADF41 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BF9BF1DD854016C3C3A8DA73 /* Project object */;
+}

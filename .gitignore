@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build output
+.build/
+build/
+**/build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.o
+*.a
+*.dylib
+*.dSYM/
+
+# Local SDK / vendored framework copies (never redistributed)
+.sdk/
+
+# Release artifacts and media samples
+dist/
+*.dmg
+*.mp4
+*.mov
+*.braw
+*.still.jpg
+
+# Local agent/assistant instructions and logs (not part of the public project)
+AGENTS.md
+CLAUDE.md
+.cursor/
+.claude/
+.agy-round*.log
+docs/PROMPT.md
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
