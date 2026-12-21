@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
    LastUpgradeVersion = "2720"
-   version = "1.7">
+   version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
       buildImplicitDependencies = "YES">
@@ -55,7 +55,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "D35EA13EEF05F9B0BF8AB5A0"
-            BuildableName = "MacBRAWPreview.app"
+            BuildableName = "BRAW Preview.app"
             BlueprintName = "MacBRAWPreview"
             ReferencedContainer = "container:MacBRAWPreview.xcodeproj">
          </BuildableReference>
@@ -72,7 +72,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "D35EA13EEF05F9B0BF8AB5A0"
-            BuildableName = "MacBRAWPreview.app"
+            BuildableName = "BRAW Preview.app"
             BlueprintName = "MacBRAWPreview"
             ReferencedContainer = "container:MacBRAWPreview.xcodeproj">
          </BuildableReference>

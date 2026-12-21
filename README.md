@@ -18,9 +18,64 @@ Open-source sister project of `rs-braw-preview` (ResourceSpace plugin), inheriti
   - Configurable max cache size (`GiB`, LRU eviction) and one-click manual **Clean Cache** button. Never deletes files not created by `BRAW Preview`.
 - **TCC-Safe Protected Folder Support:** Works seamlessly inside `~/Desktop`, `~/Documents`, and `~/Library/CloudStorage/...` without requiring Full Disk Access (`FileHandle` passed over XPC to `braw_open_fd`).
 
+## Installation & Setup (Step-by-Step)
+
+### 1. Prerequisites
+
+- **macOS 15.0 (Sequoia) or later** (Universal binary: Apple Silicon `arm64` & Intel `x86_64`).
+- **Blackmagic RAW runtime** installed on your Mac via **any** of these free Blackmagic Design packages (the proprietary SDK is never redistributed in this repository):
+  - **DaVinci Resolve** (`/Applications/DaVinci Resolve/DaVinci Resolve.app`)
+  - **Blackmagic RAW Player / Speed Test** (`/Applications/Blackmagic RAW/`)
+  - **Blackmagic RAW SDK** (<https://www.blackmagicdesign.com/developer/products/braw>)
+
+### 2. Download & Install the App
+
+1. Download the latest `BRAW-Preview-*.dmg` from [GitHub Releases](https://github.com/LulaMov/mac-braw-preview/releases).
+2. Open the `.dmg` and drag **BRAW Preview.app** into the **Applications** folder (`/Applications`).
+3. **First-launch Gatekeeper note** (current builds are ad-hoc signed and not Apple-notarized yet):
+   When downloaded from a browser, macOS attaches `com.apple.quarantine` and may block the first launch. Remove the quarantine attribute once in Terminal:
+   ```bash
+   xattr -cr "/Applications/BRAW Preview.app"
+   ```
+   *(Alternative without Terminal: try opening the app once, then go to **System Settings → Privacy & Security**, scroll to **Security**, and click **Open Anyway**.)*
+
+### 3. First-Launch Setup (1 Minute)
+
+1. Open **BRAW Preview** from `/Applications`. It runs quietly in the macOS menu bar at the top-right (no Dock icon).
+2. On first launch, **Preferences → Service & Diagnostics** opens automatically:
+   1. Click **Install / Update Service** to register the background `BRAWD` LaunchAgent (required so Quick Look can load `BlackmagicRawAPI.framework` outside the App Sandbox). Keep **BRAW Preview / BRAWD** allowed under **System Settings → General → Login Items & Extensions → Allow in the Background**.
+   2. Click **Open Extensions Settings** (or go to **System Settings → General → Login Items & Extensions → Quick Look**) and enable both:
+      - **BRAW Quick Look Preview**
+      - **BRAW Quick Look Thumbnail**
+   3. *(Optional)* Click **Test with BRAW File...** to confirm decoding works.
+
+> **No Full Disk Access needed:** Extensions pass a read-only `FileHandle` over XPC to `BRAWD`, so `.braw` files in `~/Desktop`, `~/Documents`, iCloud Drive, and `~/Library/CloudStorage/...` work out of the box.
+
+### 4. Using BRAW Preview
+
+- **Finder:** Select any `.braw` clip and press **Space** to preview/play, or browse Finder icon/gallery views for frame thumbnails.
+- **Menu Bar Icon:** Monitor live `BRAWD` rendering progress, uncheck **Enable Preview Creation** to pause all new decoding (cached previews keep opening), switch between the 4 **Preview Creation** modes, or open **Preferences… (`⌘,`)**.
+
+### 5. Uninstall
+
+1. Open **Preferences → Service & Diagnostics** from the menu bar icon and click **Remove Service**.
+2. Quit **BRAW Preview** from the menu bar, then move `/Applications/BRAW Preview.app` to Trash.
+
+### Building from Source
+
+```bash
+# Universal Release build (arm64 + x86_64)
+CONFIGURATION=Release ./scripts/build.sh
+
+# Full test suite
+./scripts/test.sh
+```
+
+See [docs/INSTALACAO.md](docs/INSTALACAO.md) for the full developer setup guide.
+
 ## Status
 
-Active development — Round 6 validated on macOS 27.2.1 (`arm64` + universal `x86_64 arm64` Release build). See `docs/PROGRESS.md` and `docs/VALIDACAO.md`.
+Active development — Round 6 validated on macOS 27.2.1 (`arm64` + universal `x86_64 arm64` Release build). See [docs/PROGRESS.md](docs/PROGRESS.md) and [docs/VALIDACAO.md](docs/VALIDACAO.md).
 
 ## Requirements
 

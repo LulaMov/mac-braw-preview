@@ -157,3 +157,17 @@ Executed against `/Applications/Blackmagic RAW/Blackmagic RAW Speed Test.app/Con
   ```
   - `swift test`: **`✔ Test run with 71 tests in 15 suites passed after 5.384 seconds.`**
   - `xcodebuild test`: **`✔ Test run with 71 tests in 15 suites passed after 5.470 seconds.`** → **`** TEST SUCCEEDED **`**.
+
+### 7. README Step-by-Step Guide & `v0.1.0` Release DMG (2026-12-21)
+
+- Updated root `README.md` with step-by-step user installation instructions (Blackmagic RAW runtime prerequisites, `.dmg` install, `xattr -cr` Gatekeeper quarantine removal, `BRAWD` LaunchAgent & Quick Look extension activation, usage, uninstall, and source build).
+- Commands executed:
+  ```bash
+  ./scripts/test.sh && BETA_VERSION=0.1.0 ./scripts/package-beta-dmg.sh
+  ```
+- Real outputs:
+  - `swift test` (`MacBRAWCoreTests`): **`✔ Test run with 71 tests in 15 suites passed after 6.303 seconds.`**
+  - `decoder` (`argparse-test` ASan+UBSan `9/9` + `c_api_test PASSED`).
+  - `xcodebuild test` (`MacBRAWPreviewTests`): **`✔ Test run with 71 tests in 15 suites passed after 5.995 seconds.`** → **`** TEST SUCCEEDED **`**.
+  - Universal `Release` build (`x86_64 arm64`, `codesign --verify --deep --strict` OK) → **`** BUILD SUCCEEDED **`**.
+  - `dist/BRAW-Preview-0.1.0.dmg` (`3.8M`, `hdiutil verify` `VALID`), SHA-256: `ef4913321e3c6b712cd53b83405ce533663f3034534d541a38656f0b6ce96b57`.

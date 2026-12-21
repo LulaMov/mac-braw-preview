@@ -1,6 +1,6 @@
 # Continue From Here
 
-Updated on 2026-12-08 (Round 6 complete + App rename to `BRAW Preview` / `com.lulamov.BRAWPreview`, custom 2D `AppIcon.icns`, bilingual `docs/BETA-README.txt`, `dist/BRAW-Preview-0.1.0-beta.dmg` packaged, and hermetic `BRAWDServiceCore` prewarm key fix verified).
+Updated on 2026-12-21 (Round 6 complete + `README.md` step-by-step installation guide + `v0.1.0` universal Release DMG `dist/BRAW-Preview-0.1.0.dmg` packaged and verified).
 
 ## Current State
 
